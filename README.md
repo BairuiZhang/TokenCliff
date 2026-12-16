@@ -84,9 +84,18 @@ TokenCliff measures robustness under observable episode-level output-token const
 ## Citation
 
 ```bibtex
-@inproceedings{zhang2026tokencliff,
-  title     = {TokenCliff: Benchmarking Output-Token Budget Sensitivity in Multi-Turn LLM Agents},
-  author    = {Zhang, Bairui and Liu, Weixuan and Xue, Defan and Zhang, Yongqi},
-  year      = {2026}
+@inproceedings{zhang-etal-2026-tokencliff,
+  title = {{T}oken{C}liff: Benchmarking Output-Token Budget Sensitivity in Multi-Turn {LLM} Agents},
+  author = {Zhang, Bairui and Liu, Weixuan and Xue, Defan and Zhang, Yongqi},
+  editor = {Lee, Hung-Yi and Dev, Sunipa and Li, Junyi Jessy and Elliott, Desmond},
+  booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
+  month = oct,
+  year = {2026},
+  address = {Budapest, Hungary},
+  publisher = {Association for Computational Linguistics},
+  url = {https://aclanthology.org/2026.emnlp-main.410/},
+  doi = {10.18653/2026.emnlp-main.410},
+  pages = {9415--9427},
+  isbn = {979-8-89176-459-0}
 }
 ```
